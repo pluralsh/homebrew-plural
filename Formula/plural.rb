@@ -5,21 +5,21 @@
 class Plural < Formula
   desc "CLI for interacting with the plural platform"
   homepage "https://docs.plural.sh"
-  version "0.12.69"
+  version "0.12.71"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/pluralsh/plural-cli/releases/download/v0.12.69/plural-cli_0.12.69_Darwin_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "5c398c00222e5f18d8cc74332eb7ed9f5e0905c337123b39aea289472011b32e"
+      url "https://github.com/pluralsh/plural-cli/releases/download/v0.12.71/plural-cli_0.12.71_Darwin_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "955ca66c1283a4416b5b4e813988b849245ab9c8816027e360ceef158bb9f3ff"
 
       define_method(:install) do
         bin.install "plural"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/pluralsh/plural-cli/releases/download/v0.12.69/plural-cli_0.12.69_Darwin_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "74a96b8f066c6ebe81810d1681bc9e1fc363b810f0efabcef8e5133590549e09"
+      url "https://github.com/pluralsh/plural-cli/releases/download/v0.12.71/plural-cli_0.12.71_Darwin_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "8feac9c637461db6f4c89b43f97c3a13f5cc79b1414f1f1b343685c8180a80ed"
 
       define_method(:install) do
         bin.install "plural"
@@ -29,15 +29,15 @@ class Plural < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pluralsh/plural-cli/releases/download/v0.12.69/plural-cli_0.12.69_Linux_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "1d505eabc29cf1254cae87dac4d8c4214bb4eb086626023b3aa497ea0c7ae1f9"
+      url "https://github.com/pluralsh/plural-cli/releases/download/v0.12.71/plural-cli_0.12.71_Linux_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "a4232380f0b1103d9d1914de321d5b8677deb7e39b98b01d4e68410158dfb4fb"
       define_method(:install) do
         bin.install "plural"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pluralsh/plural-cli/releases/download/v0.12.69/plural-cli_0.12.69_Linux_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "d4d18b5a962296d8e4c755618485d92b4a8eeb5119e4d4f38de942787f50bfc2"
+      url "https://github.com/pluralsh/plural-cli/releases/download/v0.12.71/plural-cli_0.12.71_Linux_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "16cf53180a9a2624eb13f085383cb0de0bc0dded7fb0506b2b235a93c5eefeb3"
       define_method(:install) do
         bin.install "plural"
       end
